@@ -1,0 +1,29 @@
+ # macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node (if using any local tooling)
+node_modules/
+npm-debug.log*
+
+# Editor files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# p5.js editor backup files
+*.bak
+
+# Media exports / renders
+/renders/
+/exports/
+*.mp4
+*.mov
